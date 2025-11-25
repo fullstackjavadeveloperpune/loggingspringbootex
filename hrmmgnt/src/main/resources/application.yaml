@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: hrmmgnt
+
+logging:
+  level:
+    root: TRACE
